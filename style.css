@@ -17,7 +17,7 @@ body {
 }
 @media (min-width: 800px) {
   body {
-    overflow: hidden;
+    overflow: auto;
   }
 }
 .container-fluid {
@@ -28,6 +28,7 @@ body {
   margin: 4rem auto;
   border-radius: 10px;
   margin: 0;
+  overflow-y: auto;
 }
 
 .weather_header {
@@ -150,17 +151,31 @@ input::placeholder {
   .weather_header {
     flex-direction: column;
   }
-
+  .weather_header {
+    margin-top: 80px;
+  }
   .weather_units {
     margin-top: 1rem;
   }
 }
 
 @media (max-width: 400px) {
-  .weather_info {
-    grid-template-columns: none;
+  .weather_search {
+    width: 100%;
+  }
+
+  .weather_search input {
+    width: 100%;
+    padding: 0.5rem 2rem;
+    font-size: 14px;
+  }
+
+  .weather_search i {
+    top: 50%;
+    transform: translateY(-50%);
   }
 }
+
 .alert-danger {
   color: #842029;
   background-color: #f8d7da;

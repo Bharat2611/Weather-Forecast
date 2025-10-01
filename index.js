@@ -71,7 +71,10 @@ const getWeatherData = async () => {
     const alert_danger = document.querySelector(".alert-danger");
     setTimeout(() => {
       alert_danger.style.display = "block";
-    }, 1000);
+      setTimeout(() => {
+        alert_danger.style.display = "none";
+      }, 3000);
+    });
   }
 };
 document.body.addEventListener("load", getWeatherData());
